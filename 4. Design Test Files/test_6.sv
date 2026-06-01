@@ -6,7 +6,7 @@ class Random_stress_seq extends Ram_base_seq;
 
   // Override drive_tx to allow pure randomization for this specific sequence
   task body();
-    for(int i = 0; i < loop * 20; i++) begin
+    for(int i = 0; i < 2*512; i++) begin
       seq_item = Input_item::type_id::create("seq_item");
       wait_for_grant();
       assert(seq_item.randomize()); 
