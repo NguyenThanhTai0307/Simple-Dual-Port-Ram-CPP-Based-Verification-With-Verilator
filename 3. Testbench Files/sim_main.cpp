@@ -23,7 +23,7 @@ int main(int argc, char** argv){
     std::cout << "  SIMULATION STARTING WITH SEED: " << contextp->randSeed() << std::endl;
     std::cout << "--------------------------------------------" << std::endl;
     
-    while (!contextp->gotFinish() && contextp->time() < 1000)
+    while (!contextp->gotFinish() && contextp->time() < 50000)
     {
 
         if(contextp->time() % 5 == 0){
